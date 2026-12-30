@@ -50,6 +50,7 @@
 | 2026-10-22 | 大海捞针：支付系统异常检测的机器学习框架 | [马蕾](https://github.com/Canoe-Mirror) | [PPT](./presentations/Finding%20a%20Needle%20in%20a%20Haystack%E2%80%94%E2%80%94A%20Machine%20Learning%20Framework%20for%20Anomaly%20Detection%20in%20Payment%20Systems_%E9%A9%AC%E8%95%BE.pptx) | [PDF](./presentations/Finding%20a%20Needle%20in%20a%20Haystack%E2%80%94%E2%80%94A%20Machine%20Learning%20Framework%20for%20Anomaly%20Detection%20in%20Payment%20Systems_%E9%A9%AC%E8%95%BE.pdf) |
 | 2026-10-29 | Alpha²：让 AI 寻找更好的股票信号 | [农权淳](https://github.com/NQC233) | [PPT](./presentations/Alpha2_%E5%86%9C%E6%9D%83%E6%B7%B3.pptx) | — |
 | 2026-10-29 | FinRpt | [许岸城](https://github.com/koenshen) | — | [PDF](./presentations/FinRpt-%E8%AE%B8%E5%B2%B8%E5%9F%8E.pdf) |
+| 2026-10-29 | 机器学习与可实现的有效前沿 | [蔡昊展](https://github.com/Alive354656) | [PPT](./presentations/Machine-Learning-and-the-Implementable-Efficient-Frontier_%E8%94%A1%E6%98%8A%E5%B1%95.pptx) | — |
 | 2026-10-30 | FCMR：金融跨模态多跳推理 | [陈凯欣](https://github.com/pulito1016) | [PPT](./presentations/FCMR_Robust_Evaluation_of_Financial_Cross-Modal_Multi-Hop_Reasoning_%E9%99%88%E5%87%AF%E6%AC%A3.pptx) | — |
 | 2026-11-05 | FinAgent：面向金融交易的多模态智能体 | [张云帆](https://github.com/zhangshao04) | [PPT](./presentations/FinAgent_%E5%BC%A0%E4%BA%91%E5%B8%86.pptx) | [PDF](./presentations/FinAgent_%E5%BC%A0%E4%BA%91%E5%B8%86.pdf) |
 | 2026-11-05 | 机器学习对信贷市场的影响 | [卜夕雨](https://github.com/ahhhhhy) | [PPT](./presentations/AICredit_%E5%8D%9C%E5%A4%95%E9%9B%A8.pptx) | — |
